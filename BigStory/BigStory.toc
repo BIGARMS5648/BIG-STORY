@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Big Story
+## Title-koKR: Big Story |cff9d9d9d- 지역 스토리 요약|r
+## Notes: Summarizes the story of the quests you have completed in your current zone.
+## Notes-koKR: 지금 있는 지역에서 완료한 퀘스트를 모아 이야기를 요약해 줍니다.
+## Author: bigarms5648
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: BigStoryDB
+## SavedVariablesPerCharacter: BigStoryCharDB
+
+Util.lua
+Locale.lua
+Recorder.lua
+Summarizer.lua
+UI.lua
+Core.lua

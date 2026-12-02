@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="BIGSTORY_TOGGLE" header="BIGSTORY" category="ADDONS">
+        BigStory_Toggle()
+    </Binding>
+</Bindings>
